@@ -6,7 +6,7 @@ A free, tiny menu-bar window manager for macOS that works like [Spectacle](https
 
 1. Download `Winndow.zip` from the [latest release](../../releases/latest) and unzip it.
 2. Drag **Winndow.app** into **Applications**.
-3. The first time, **right-click Winndow.app → Open → Open**. (It isn't notarized by Apple yet, so a normal double-click shows a warning.)
+3. Open the app once. It isn't notarized by Apple yet, so macOS blocks it: go to **System Settings → Privacy & Security** and click **Open Anyway**. (On macOS 14 or earlier, **right-click Winndow.app → Open → Open** instead.)
 4. When asked, allow Winndow under **System Settings → Privacy & Security → Accessibility**. That's what lets it move windows.
 5. Coming from Spectacle? Quit Spectacle first, because both apps use the same shortcuts.
 
